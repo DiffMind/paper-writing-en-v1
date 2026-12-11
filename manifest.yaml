@@ -1,0 +1,15 @@
+name: paper-writing-en
+version: 1.5.5
+description: "结合研究成果与目标期刊要求，协助完成英文论文的结构设计、学术论证与章节写作。"
+license: MIT
+entry: SKILL.md
+tags:
+- diffmind
+- english-writing
+- imrad
+- back-translation
+- local
+metadata:
+  version: 1.5.5
+  display_name: "英文期刊写作"
+  product_copy: assets/product-copy.json
